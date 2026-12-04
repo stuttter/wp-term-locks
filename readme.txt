@@ -85,6 +85,7 @@ http://github.com/stuttter/wp-term-locks/
 == Changelog ==
 
 = 2.0.0 =
+* Declare compatibility with WordPress 7.2.
 * Update base class
 
 = 1.0.1 =
